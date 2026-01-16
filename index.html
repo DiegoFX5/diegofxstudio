@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FX Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+
+    <div class="aurora-background">
+        <div id="particles-js"></div>
+        
+        <div class="orb-wrapper wrap-1"><div class="aurora-orb orb-1"></div></div>
+        <div class="orb-wrapper wrap-2"><div class="aurora-orb orb-2"></div></div>
+        <div class="orb-wrapper wrap-3"><div class="aurora-orb orb-3"></div></div>
+        
+        <div class="portfolio-orb-wrapper"><div class="portfolio-orb"></div></div>
+        <div class="transition-orb-wrapper"><div class="transition-orb"></div></div>
+        <div class="contact-orb-wrapper"><div class="contact-orb"></div></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">FX STUDIO</div>
+        </div>
+        <ul class="menu-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#portafolio">Portafolio</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="social-icons">
+            <a href="#" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </nav>
+
+    <section class="hero-container">
+        <div class="hero-content-wrapper">
+            <div class="hero-text">
+                <h1 class="main-title">
+                    <span class="hero-word">Hola,</span>&nbsp;<span class="hero-word blue-text">soy</span>&nbsp;<span class="hero-word blue-text">Diego</span>
+                </h1>
+                <p class="hero-description animated-text">
+                    Soy Diego, editor de video profesional y fundador de FX Studio, donde lidero proyectos enfocados en la narrativa visual y el impacto en redes sociales. Con una pasión profunda por la postproducción, mi objetivo es llevar cada proyecto al siguiente nivel, creando contenido que no solo se vea bien, sino que también conecte y genere resultados. Mi compromiso con la calidad me ha permitido trabajar con una gran variedad de creadores y marcas.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn-glow">Contacto</a>
+                </div>
+
+                <div class="skills-box">
+                    <h3 class="skills-title">SKILLS</h3>
+                    <div class="skills-track-wrapper">
+                        <div class="skills-track">
+                            <div class="slide"><img src="img/skills/Logo1.png" alt="Skill 1"></div>
+                            <div class="slide"><img src="img/skills/Logo2.png" alt="Skill 2"></div>
+                            <div class="slide"><img src="img/skills/Logo3.png" alt="Skill 3"></div>
+                            <div class="slide"><img src="img/skills/Logo4.png" alt="Skill 4"></div>
+                            <div class="slide"><img src="img/skills/Logo5.png" alt="Skill 5"></div>
+                            <div class="slide"><img src="img/skills/Logo6.png" alt="Skill 6"></div>
+                            
+                            <div class="slide"><img src="img/skills/Logo1.png" alt="Skill 1"></div>
+                            <div class="slide"><img src="img/skills/Logo2.png" alt="Skill 2"></div>
+                            <div class="slide"><img src="img/skills/Logo3.png" alt="Skill 3"></div>
+                            <div class="slide"><img src="img/skills/Logo4.png" alt="Skill 4"></div>
+                            <div class="slide"><img src="img/skills/Logo5.png" alt="Skill 5"></div>
+                            <div class="slide"><img src="img/skills/Logo6.png" alt="Skill 6"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="hero-image-container">
+                <div class="image-circle-bg"></div>
+                <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Foto de Diego" class="hero-profile-img">
+                <div class="small-deco-orb"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portafolio" class="portfolio-section">
+        <h2 class="section-title">Portafolio de <span>Trabajo</span></h2>
+        <div class="portfolio-container">
+            <div class="portfolio-details">
+                <div class="detail-wrapper">
+                    <div class="client-block-flex">
+                        <div class="client-photo"><img id="client-img" src="" alt="Foto Cliente"></div>
+                        <div class="client-info-text">
+                            <p id="client-name" class="name-medium">Cargando...</p>
+                            <div class="client-socials-row">
+                                <p class="handle-row-small"><i class="fa-brands fa-tiktok icon-white-small"></i> <span id="client-tiktok" class="handle-blue-small">...</span></p>
+                                <p class="handle-row-small"><i class="fa-brands fa-instagram icon-white-small"></i> <span id="client-ig" class="handle-blue-small">...</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-box-glass"><h3><i class="fa-brands fa-instagram"></i> Alcance IG</h3><p id="ig-stats" class="stat-number">--</p></div>
+                        <div class="stat-box-glass"><h3><i class="fa-brands fa-tiktok"></i> Alcance TikTok</h3><p id="tiktok-stats" class="stat-number">--</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-wrapper">
+                <button class="carousel-arrow prev"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-track">
+                    <div class="video-card" data-client-id="alan">
+                        <video loop playsinline><source src="videos/1-PLAZA DE LA DEMOCRACIA.mp4" type="video/mp4"></video>
+                        <button class="mute-btn"><i class="fa-solid fa-volume-high"></i></button>
+                    </div>
+                    <div class="video-card" data-client-id="alan">
+                        <video loop playsinline><source src="videos/2-General José Eduvigis Díaz.mp4" type="video/mp4"></video>
+                        <button class="mute-btn"><i class="fa-solid fa-volume-high"></i></button>
+                    </div>
+                    <div class="video-card" data-client-id="alan">
+                        <video loop playsinline><source src="videos/3-GRAN HOTEL DEL PARAGUAY.mp4" type="video/mp4"></video>
+                        <button class="mute-btn"><i class="fa-solid fa-volume-high"></i></button>
+                    </div>
+                    <div class="video-card" data-client-id="alan">
+                        <video loop playsinline><source src="videos/4-DR FRANCIA.mp4" type="video/mp4"></video>
+                        <button class="mute-btn"><i class="fa-solid fa-volume-high"></i></button>
+                    </div>
+                    <div class="video-card" data-client-id="alan">
+                        <video loop playsinline><source src="videos/5-BASÍLICA DE CAACUPE.mp4" type="video/mp4"></video>
+                        <button class="mute-btn"><i class="fa-solid fa-volume-high"></i></button>
+                    </div>
+                </div>
+                <button class="carousel-arrow next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>¡Es hora de hablar<br>de <span class="blue">ti!</span></h2>
+                <p>¿Te gustaría trabajar conmigo en tu proyecto y <strong>lograr increíbles resultados?</strong> No dudes en contactarte conmigo y mi equipo. Te resolveremos cualquier duda que necesites.</p>
+                <div class="contact-methods">
+                    <div class="method-item"><i class="fa-solid fa-envelope"></i><a href="mailto:hola@fxstudio.com">hola@fxstudio.com</a></div>
+                    <div class="method-item"><i class="fa-solid fa-phone"></i><a href="tel:+595985637567">+595 985 637 567</a></div>
+                </div>
+                <div class="contact-socials">
+                    <a href="#" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form action="#" method="POST" class="contact-form">
+                    <div class="form-group"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" required></div>
+                    <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required></div>
+                    <div class="form-group"><label for="servicio">¿Qué tipo de trabajo necesitas?</label>
+                        <select id="servicio" name="servicio"><option value="edicion">Edición de Video</option><option value="postproduccion">Postproducción</option><option value="identidad">Identidad Visual</option><option value="otro">Otro</option></select>
+                    </div>
+                    <div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="4"></textarea></div>
+                    <button type="submit" class="btn-glow btn-submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="final-titles-container">
+        <div class="content-final">
+            <h1>
+                <span class="word">Tu</span>
+                <span class="word">Visión,</span>
+                <span class="word blue">Nuestra</span>
+                <span class="word blue">Edición</span>
+            </h1>
+            <p class="scroll-animated-text">Edición de Video y Postproducción Profesional</p>
+        </div>
+    </div>
+
+    <footer class="glass-footer">
+        <p>&copy; 2025 DiegoFxStudio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const finalSection = document.querySelector('.final-titles-container');
+            const observerOptions = { root: null, threshold: 0.3 };
+            const observerCallback = (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-now');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            };
+            const observer = new IntersectionObserver(observerCallback, observerOptions);
+            if (finalSection) observer.observe(finalSection);
+
+            const cursor = document.querySelector('.custom-cursor');
+            let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0;
+            const speed = 0.15;
+            document.addEventListener('mousemove', (e) => { mouseX = e.clientX; mouseY = e.clientY; });
+            function animateCursor() {
+                let distX = mouseX - cursorX; let distY = mouseY - cursorY;
+                cursorX += distX * speed; cursorY += distY * speed;
+                cursor.style.left = cursorX + 'px'; cursor.style.top = cursorY + 'px';
+                requestAnimationFrame(animateCursor);
+            }
+            animateCursor();
+
+            const clickables = document.querySelectorAll('a, button, .video-card, input, textarea, select, .btn-submit');
+            clickables.forEach(el => {
+                el.addEventListener('mouseenter', () => { cursor.classList.add('hover-active'); });
+                el.addEventListener('mouseleave', () => { cursor.classList.remove('hover-active'); });
+            });
+
+            particlesJS("particles-js", {
+                "particles": {
+                    "number": { "value": 60, "density": { "enable": true, "value_area": 800 } },
+                    "color": { "value": "#ffffff" }, "shape": { "type": "circle" },
+                    "opacity": { "value": 0.3, "random": true, "anim": { "enable": true, "speed": 0.5, "opacity_min": 0.1, "sync": false } },
+                    "size": { "value": 3, "random": true },
+                    "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.2, "width": 1 },
+                    "move": { "enable": true, "speed": 1, "direction": "none", "random": true, "straight": false, "out_mode": "out", "bounce": false }
+                },
+                "interactivity": {
+                    "detect_on": "canvas",
+                    "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": false }, "resize": true },
+                    "modes": { "grab": { "distance": 180, "line_linked": { "opacity": 0.6 } } }
+                }, "retina_detect": true
+            });
+
+            const clientsDB = {
+                'alan': { name: 'Alan Ayala', tiktokHandle: '@alanalexisa', igHandle: '@alanayalab', followersIG: '9.2K', followersTikTok: '12.2K', photoUrl: 'img/foto_alan.png' }
+            };
+            const cards = Array.from(document.querySelectorAll('.video-card'));
+            const nextButton = document.querySelector('.carousel-arrow.next');
+            const prevButton = document.querySelector('.carousel-arrow.prev');
+            const domElements = {
+                name: document.getElementById('client-name'), tiktok: document.getElementById('client-tiktok'),
+                ig: document.getElementById('client-ig'), statsIG: document.getElementById('ig-stats'),
+                statsTikTok: document.getElementById('tiktok-stats'), photo: document.getElementById('client-img')
+            };
+            let currentIndex = 0;
+
+            cards.forEach(card => {
+                const btn = card.querySelector('.mute-btn');
+                const video = card.querySelector('video');
+                if(btn && video) {
+                    btn.addEventListener('click', (e) => { e.stopPropagation(); video.muted = !video.muted; btn.innerHTML = video.muted ? '<i class="fa-solid fa-volume-xmark"></i>' : '<i class="fa-solid fa-volume-high"></i>'; });
+                    video.addEventListener('ended', () => nextButton.click());
+                }
+            });
+
+            function updateCarousel() {
+                cards.forEach((card, index) => {
+                    card.className = 'video-card';
+                    const video = card.querySelector('video');
+                    if (index !== currentIndex && video) { video.pause(); video.currentTime = 0; }
+                    let position = (index - currentIndex + cards.length) % cards.length;
+                    if (position === 0) {
+                        card.classList.add('active');
+                        const data = clientsDB[card.dataset.clientId];
+                        if (data) {
+                            domElements.name.textContent = data.name; domElements.tiktok.textContent = data.tiktokHandle;
+                            domElements.ig.textContent = data.igHandle; domElements.statsIG.textContent = data.followersIG;
+                            domElements.statsTikTok.textContent = data.followersTikTok; domElements.photo.src = data.photoUrl;
+                        }
+                        if(video) video.play().catch(e => { video.muted = true; const btn = card.querySelector('.mute-btn'); if(btn) btn.innerHTML = '<i class="fa-solid fa-volume-xmark"></i>'; video.play(); });
+                    } else if (position === 1) card.classList.add('next');
+                    else if (position === cards.length - 1) card.classList.add('prev');
+                    else if (position < cards.length / 2) card.classList.add('hide-right');
+                    else card.classList.add('hide-left');
+                });
+            }
+            nextButton.addEventListener('click', () => { currentIndex = (currentIndex + 1) % cards.length; updateCarousel(); });
+            prevButton.addEventListener('click', () => { currentIndex = (currentIndex - 1 + cards.length) % cards.length; updateCarousel(); });
+            updateCarousel();
+        });
+    </script>
+</body>
+</html>
